@@ -1,21 +1,10 @@
-# Python bytecode (archivos temporales de ejecución)
 __pycache__/
 *.py[cod]
 *$py.class
-
-# Entornos virtuales (si llegas a usar venv o conda)
 venv/
 env/
 .env
-
-# Configuración de editores (VS Code, PyCharm, etc.)
 .vscode/
 .idea/
-
-# Archivos del sistema
 .DS_Store
 Thumbs.db
-
-# Opcional: Si quieres que cada usuario cree su propio extensions.json, 
-# podrías ignorarlo, pero para este proyecto es mejor SUBIRLO.
-# Por ahora, NO lo pongas aquí para que el repo funcione al clonarlo.
